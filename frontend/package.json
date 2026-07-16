@@ -1,0 +1,20 @@
+{
+  "name": "solid-personal-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "solid-js": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.5",
+    "typescript": "^5.5.2",
+    "vite": "^5.5.3",
+    "vite-plugin-solid": "^3.7.3"
+  }
+}

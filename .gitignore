@@ -1,0 +1,16 @@
+# Node
+node_modules
+npm-debug.log*
+package-lock.json
+
+# Build outputs
+frontend/dist
+dist
+
+# Local env
+.env*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
